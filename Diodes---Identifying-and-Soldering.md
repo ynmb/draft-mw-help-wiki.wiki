@@ -1,1 +1,1 @@
-asdasd
+https://mechwild.com/guides/general/diodes/
