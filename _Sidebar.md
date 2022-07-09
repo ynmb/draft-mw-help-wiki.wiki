@@ -9,6 +9,7 @@
 * [Firmware](https://github.com/ynmb/draft-mw-help-wiki/wiki/Firmware)
 * [VIA vs. VIAL](https://github.com/ynmb/draft-mw-help-wiki/wiki/VIA-vs.-VIAL)
 * [Bridged Pins](https://github.com/ynmb/draft-mw-help-wiki/wiki/Bridged-Pins)
+* [Recommended Kit for Soldering](https://github.com/ynmb/draft-mw-help-wiki/wiki/Recommended-Kit-for-Soldering)
 
 **Components**
 * [MCUs, Pro Micros, and Black Pills](https://github.com/ynmb/draft-mw-help-wiki/wiki/MCUs,-Pro-Micros,-and-Black-Pills)
