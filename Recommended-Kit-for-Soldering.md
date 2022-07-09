@@ -1,0 +1,1 @@
+https://kit.co/MechWild/keyboard-soldering
