@@ -3,6 +3,7 @@
 * [Single Key or Scattered Keys Not Responding](https://github.com/ynmb/draft-mw-help-wiki/wiki/Single-Key-or-Scattered-Keys-Not-Responding)
 * [Column of Keys Not Responding](https://github.com/ynmb/draft-mw-help-wiki/wiki/Column-of-Keys-Not-Responding)
 * [No Response from Computer when MCU Connected](https://github.com/ynmb/draft-mw-help-wiki/wiki/No-Response-from-Computer-when-MCU-Connected)
+* [How to Make Waka Beep Boop](https://github.com/ynmb/draft-mw-help-wiki/wiki/How-to-Make-Waka-Beep-Boop)
 
 **Foundation**
 * [Soldering](https://github.com/ynmb/draft-mw-help-wiki/wiki/Soldering)
